@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Calonsky 👋
+# Hey, I'm Ned 👋
 
 **Systems developer · AI enthusiast · Building things that shouldn't work on consumer hardware**
 
