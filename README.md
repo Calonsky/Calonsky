@@ -25,28 +25,19 @@
 
 ---
 
-### 🛠 Tech Stack
+### 🛠 Skills
 
 <div align="center">
 
-**Systems & AI Core**
+**Web**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Application Layer**
+**Hardware**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**AI / ML**
-
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logoColor=white)
-![GGUF](https://img.shields.io/badge/GGUF-int4%2Fint8-brightgreen?style=for-the-badge)
+![Android](https://img.shields.io/badge/Phone_Repair-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware_Diagnostics-FF6B35?style=for-the-badge&logo=ifixit&logoColor=white)
 
 </div>
 
