@@ -39,6 +39,13 @@
 ![Android](https://img.shields.io/badge/Phone_Repair-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Hardware](https://img.shields.io/badge/Hardware_Diagnostics-FF6B35?style=for-the-badge&logo=ifixit&logoColor=white)
 
+**AI Tools**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-6C4AB6?style=for-the-badge&logo=alibabadotcom&logoColor=white)
+
 </div>
 
 ---
